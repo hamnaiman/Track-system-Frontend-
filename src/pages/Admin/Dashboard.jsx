@@ -1,15 +1,14 @@
-// src/pages/Admin/Dashboard.jsx
-import React from 'react';
-
-
-const Dashboard = () => {
-return (
-<div>
-<h2 className="text-2xl font-bold mb-4">Admin Dashboard</h2>
-<p>Welcome to the Admin Panel. Here you can manage all trademark operations.</p>
-</div>
-);
+const AdminDashboard = () => {
+  return (
+    <div className="bg-white p-6 rounded shadow">
+      <h1 className="text-2xl font-bold text-gray-800">
+        Welcome to AccMaster Admin Panel
+      </h1>
+      <p className="mt-2 text-gray-600">
+        Select any module from the left sidebar to start working.
+      </p>
+    </div>
+  );
 };
 
-
-export default Dashboard;
+export default AdminDashboard;
